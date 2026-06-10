@@ -7,6 +7,8 @@ Conception d’une interface utilisateur (Tkinter) pour tester des images inédi
 
 Résultats : Précision de 92 % avec CNN, surpassant la méthode classique (79,5 %).
 /
+
+
 Pneumonia Detection Platform
 Development of an AI application capable of classifying chest X-rays into two categories: NORMAL or PNEUMONIA.
 
